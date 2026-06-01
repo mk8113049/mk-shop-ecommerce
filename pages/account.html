@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - MK Shop</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="../index.html" style="text-decoration: none; color: var(--white); display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>MK Shop</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="categories.html" class="nav-link">Categories</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="cart.html" class="icon-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="account.html" class="icon-link">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Account Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2>👤 My Account</h2>
+            <div style="margin-top: 2rem; max-width: 600px;">
+                <div style="background: var(--white); padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 1.5rem;">Profile Information</h3>
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; color: #666; margin-bottom: 0.5rem;">Full Name</label>
+                        <input type="text" value="John Doe" style="width: 100%; padding: 0.8rem; border: 2px solid var(--light-color); border-radius: 8px;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; color: #666; margin-bottom: 0.5rem;">Email</label>
+                        <input type="email" value="john@example.com" style="width: 100%; padding: 0.8rem; border: 2px solid var(--light-color); border-radius: 8px;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; color: #666; margin-bottom: 0.5rem;">Phone</label>
+                        <input type="tel" value="+91 98765 43210" style="width: 100%; padding: 0.8rem; border: 2px solid var(--light-color); border-radius: 8px;">
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Update Profile</button>
+                </div>
+
+                <div style="background: var(--white); padding: 2rem; border-radius: 15px; box-shadow: var(--shadow);">
+                    <h3 style="color: var(--primary-color); margin-bottom: 1.5rem;">Account Settings</h3>
+                    <button class="btn btn-secondary" style="width: 100%; margin-bottom: 0.5rem;">My Orders</button>
+                    <button class="btn btn-secondary" style="width: 100%; margin-bottom: 0.5rem;">Change Password</button>
+                    <button class="btn btn-secondary" style="width: 100%; margin-bottom: 0.5rem;">Saved Addresses</button>
+                    <button class="btn btn-secondary" style="width: 100%; background: #fee; color: #c00; border-color: #c00; margin-top: 1rem;">Logout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About MK Shop</h3>
+                    <p>Your trusted online shopping destination for quality products at great prices.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: info@mkshop.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MK Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
